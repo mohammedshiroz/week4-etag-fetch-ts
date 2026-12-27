@@ -1,0 +1,12 @@
+{
+  "name": "week4-etag-fetch-ts",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "server": "node server.ts",
+    "client": "node client.ts"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
